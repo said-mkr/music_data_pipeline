@@ -1,6 +1,6 @@
 # Music Data Pipeline - Simulation de Plateforme de Streaming
 
-Projet academique - Ecole IPSI (Master Data Engineering)
+Projet academique - Ecole IPPSI 
 
 ## Presentation
 
@@ -164,6 +164,4 @@ Projet academique realise en groupe.
 
 Refactorisation, structuration, documentation et mise en production GitHub: Said Mekaouar.
 
-## Contact
 
-LinkedIn: https://www.linkedin.com/in/TON-LINKEDIN
